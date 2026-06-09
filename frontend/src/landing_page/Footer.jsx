@@ -9,13 +9,17 @@ const footerLinkStyle = {
 function Footer() {
   return (
     <section className="footer" style={{ backgroundColor: "#fbfbfb" }}>
-      <div className="container border-top" style={{ padding: "50px 0" }}>
-        <div className="row" style={{ padding: " 0 75px" }}>
+      <div className="container border-top" style={{ padding: "40px 75px" }}>
+        <div className="row">
           <div className="col">
             <img
               src={navLogo}
               alt="Logo"
-              style={{ width: "300px", paddingBottom: "1.8rem" }}
+              style={{
+                width: "100%",
+                display: "block",
+                paddingBottom: ".8rem",
+              }}
             />
             <p>© 2010 - 2026, Zerodha Broking Ltd.</p>
             <p> All rights reserved.</p>
