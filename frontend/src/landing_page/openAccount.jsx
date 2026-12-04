@@ -1,11 +1,11 @@
-import React from "react";
+import { Link } from "react-router-dom";
 
 function OpenAccount() {
   return (
     <section className="OpenAccount" style={{ paddingBottom: "120px" }}>
       <div className="container">
         <div className="row text-center">
-          <h1 className="mt-4 fs-4">Open a Zerodha account</h1>
+          <h1 className="mt-4 fs-4">Explore the trading demo</h1>
           <p
             style={{
               marginTop: "10px",
@@ -17,12 +17,12 @@ function OpenAccount() {
             Modern platforms and apps, ₹0 investments, and flat ₹20 intraday and
             F&O trades.
           </p>
-          <button
+          <Link to="/signup"
             className="mt-4 btn btn-primary fs-5"
             style={{ padding: "10px 30px", width: "21%", margin: "0 auto" }}
           >
-            Sign up for free
-          </button>
+            Create demo profile
+          </Link>
         </div>
       </div>
     </section>

@@ -1,4 +1,4 @@
-import React from "react";
+import { Link } from "react-router-dom";
 import homeHeroImage from "../../../../images/homeHero.png";
 
 function Hero() {
@@ -17,12 +17,12 @@ function Hero() {
             Online platform to invest in stocks, derivatives, mutual funds,
             ETFs, bonds, and more.
           </p>
-          <button
+          <Link to="/signup"
             className="mt-4 btn btn-primary fs-5"
             style={{ padding: "10px 30px", width: "21%", margin: "0 auto" }}
           >
-            Sign up for free
-          </button>
+            Create demo profile
+          </Link>
         </div>
       </div>
     </section>

@@ -1,0 +1,39 @@
+﻿.signup-shell {
+  max-width: 1020px;
+  margin: 0 auto;
+  padding: clamp(36px, 6vw, 80px) 22px 72px;
+  color: #243647;
+}
+.signup-heading { margin-bottom: 32px; }
+.signup-heading h1 { font-size: clamp(2rem, 4vw, 3rem); font-weight: 550; letter-spacing: -.035em; }
+.signup-heading p, .signup-panel p, .signup-official p { line-height: 1.65; }
+.signup-layout { display: grid; grid-template-columns: 1.1fr 1fr; align-items: center; gap: clamp(24px, 5vw, 64px); }
+.signup-art img { display: block; width: 100%; height: auto; }
+.signup-panel {
+  border: 1px solid #cfdae3;
+  border-top: 4px solid #235d79;
+  padding: clamp(20px, 3vw, 36px);
+  border-radius: 8px;
+  overflow-wrap: anywhere;
+}
+.signup-panel h2, .signup-official h2 { font-size: 1.4rem; }
+.signup-panel label { display: block; font-weight: 600; margin: 20px 0 6px; }
+.signup-panel input {
+  box-sizing: border-box;
+  width: 100%; padding: 10px 12px; border: 1px solid #738596; border-radius: 4px; font: inherit;
+}
+.signup-shell .signup-primary {
+  display: block; width: fit-content; margin-top: 18px; border: 0; border-radius: 5px;
+  padding: 10px 20px; background: #235d79; color: white; font: inherit; text-decoration: none;
+}
+.signup-primary:hover { background: #17465d; }
+.signup-secondary, .signup-edit { display: block; margin-top: 14px; }
+.signup-edit { background: none; border: 0; padding: 0; color: #235d79; text-decoration: underline; }
+.signup-panel [role="alert"] { color: #932924; }
+.signup-shell :focus-visible { outline: 3px solid #286f94; outline-offset: 3px; }
+.signup-official { border-top: 1px solid #cfdae3; margin-top: 48px; padding-top: 24px; }
+.signup-official p { margin-bottom: 6px; }
+@media (max-width: 700px) {
+  .signup-layout { display: flex; flex-direction: column-reverse; align-items: stretch; }
+  .signup-art { max-width: 380px; margin: auto; }
+}
