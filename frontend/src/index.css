@@ -223,9 +223,3 @@ section.History {
 .homeEnd a:hover{
     color: #387ed1;
 }
-
-.universe-text {
-    color: #666;
-    font-size: 12px;
-    min-height: 60px;
-}
