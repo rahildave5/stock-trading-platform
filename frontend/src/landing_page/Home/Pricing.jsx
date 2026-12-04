@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 import pricing from "../../../../images/pricing-eq.svg";
 import pricing1 from "../../../../images/pricingEquity.svg";
 import pricing2 from "../../../../images/pricing20.svg";
@@ -16,13 +17,13 @@ function Pricing() {
               We pioneered the concept of discount broking and price
               transparency in India. Flat fees and no hidden charges.
             </p>
-            <a className="fs-6" href="/">
+            <Link className="fs-6" to="/pricing">
               See pricing{" "}
               <i
                 className="fa-solid fa-arrow-right"
                 style={{ fontSize: "14px" }}
               ></i>
-            </a>
+            </Link>
           </div>
 
           <div className="col-7 mt-4">

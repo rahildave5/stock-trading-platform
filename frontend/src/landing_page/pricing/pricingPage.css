@@ -1,0 +1,48 @@
+﻿.pricing-page {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: clamp(40px, 6vw, 80px) 20px 80px;
+  color: #424242;
+  line-height: 1.65;
+}
+.price-overview { text-align: center; }
+.price-overview h1 { margin: 0; font-size: clamp(2rem, 4vw, 3rem); font-weight: 500; }
+.price-subtitle { color: #666; font-size: 1.2rem; }
+.price-highlights {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 32px;
+  margin: clamp(32px, 5vw, 64px) 0;
+}
+.price-highlights img { width: 216px; max-width: 100%; height: 160px; object-fit: contain; }
+.pricing-page h2 { font-size: 1.5rem; font-weight: 500; }
+.price-highlights h2 { margin: 12px 0; }
+.price-highlights p { margin: 0; }
+.price-segments {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 12px;
+  border-bottom: 1px solid #d8d8d8;
+}
+.price-segments a { padding: 10px 12px; text-decoration: none; border-bottom: 3px solid transparent; }
+.pricing-page a { color: #2864aa; }
+.price-segments [aria-current] { color: #333; border-bottom-color: #387ed1; font-weight: 600; }
+.price-table-scroll { overflow-x: auto; margin-top: 20px; scroll-margin-top: 32px; }
+.price-table { width: 100%; border: 1px solid #ddd; border-collapse: collapse; font-size: .94rem; }
+.price-table-wide { min-width: 720px; }
+.price-table th, .price-table td { padding: 12px; text-align: left; vertical-align: top; }
+.price-table th { font-weight: 550; }
+.price-table thead { border-bottom: 1px solid #ddd; }
+.price-table tbody tr:nth-child(odd) { background: #f7f8fa; }
+.price-calculator { display: inline-block; margin-top: 16px; }
+.price-account-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px; }
+.price-account-grid, .price-notes { margin-top: 56px; }
+.price-account-grid p, .price-notes p { margin-top: 12px; }
+.price-notes details { padding: 12px 0; border-bottom: 1px solid #ddd; }
+.pricing-page :focus-visible { outline: 2px solid #2864aa; outline-offset: 2px; }
+@media (max-width: 700px) {
+  .price-highlights, .price-account-grid { grid-template-columns: 1fr; }
+  .price-highlights img { height: 110px; }
+  .price-segments { gap: 0; }
+  .price-segments a { padding-inline: 8px; }
+}
