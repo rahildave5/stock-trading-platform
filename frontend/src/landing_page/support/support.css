@@ -1,0 +1,38 @@
+﻿.support-page {
+  width: min(1060px, calc(100% - 36px));
+  margin: clamp(32px, 5vw, 72px) auto;
+  color: #263b4a;
+  line-height: 1.6;
+}
+.support-intro {
+  display: grid;
+  grid-template-columns: 3fr 2fr;
+  align-items: center;
+  gap: clamp(20px, 5vw, 64px);
+  padding: clamp(22px, 4vw, 48px);
+  background: #f1f7fa;
+  border-radius: 12px;
+}
+.support-intro h1 { font-size: clamp(2.1rem, 5vw, 3rem); margin: 0; }
+.support-intro p { margin: 8px 0 24px; }
+.support-intro img { width: 100%; max-height: 200px; object-fit: contain; }
+.support-intro label { display: block; margin-bottom: 6px; font-weight: 600; }
+.support-intro input { width: 100%; box-sizing: border-box; border: 1px solid #7893a2; border-radius: 5px; padding: 11px 14px; font: inherit; }
+.support-layout { display: grid; grid-template-columns: minmax(0, 2fr) minmax(220px, 1fr); gap: clamp(24px, 5vw, 64px); margin-top: 40px; }
+.support-page h2 { font-size: 1.45rem; margin: 0 0 16px; }
+.support-count:empty { margin: 0; }
+.support-group { border-bottom: 1px solid #d2dfe6; }
+.support-group summary { padding: 14px 2px; cursor: pointer; font-weight: 600; }
+.support-group ul, .support-resources ul { list-style: none; padding: 0; margin: 0; }
+.support-group ul { padding: 0 0 14px 20px; }
+.support-page li { padding: 3px 0; }
+.support-page a, .support-clear { color: #205f81; text-underline-offset: 3px; }
+.support-resources { align-self: start; padding: 24px; border: 1px solid #d2dfe6; border-radius: 8px; }
+.support-resources h2:not(:first-child) { margin-top: 24px; }
+.support-resources .support-tickets { display: block; width: fit-content; background: #215c78; color: white; padding: 9px 14px; border-radius: 4px; margin-bottom: 12px; text-decoration: none; }
+.support-clear { border: none; padding: 8px 0; background: none; text-decoration: underline; }
+.support-page :focus-visible { outline: 3px solid #367ba1; outline-offset: 3px; }
+@media (max-width: 700px) {
+  .support-intro, .support-layout { grid-template-columns: 1fr; }
+  .support-intro img { display: none; }
+}

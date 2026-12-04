@@ -68,7 +68,7 @@ function Footer() {
             <a href="#" className="footer-link" style={footerLinkStyle}>
               Circular
             </a>
-            <a href="#" className="footer-link" style={footerLinkStyle}>
+            <a href="/support" className="footer-link" style={footerLinkStyle}>
               Support portal
             </a>
             <a href="#" className="footer-link" style={footerLinkStyle}>
